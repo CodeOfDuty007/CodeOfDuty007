@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 195" width="900" height="195" fill="none" role="img" aria-labelledby="title desc">
+<title id="title">The three dock lamps</title>
+<desc id="desc">Dark, lit, dark. Switch on all three.</desc>
+<style>text{font-family:'Helvetica Neue',Arial,'Liberation Sans',sans-serif}.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><radialGradient id="lamp"><stop stop-color="#fff9bc" stop-opacity=".85"/><stop offset="100%" stop-color="#f9d956" stop-opacity="0"/></radialGradient><linearGradient id="panel" x2="0%" y2="100%"><stop offset="0%" stop-color="#1e2c4a"/><stop offset="100%" stop-color="#101b34"/></linearGradient></defs>
+<rect width="900" height="195" rx="20" fill="url(#panel)"/>
+<rect x="9" y="9" width="882" height="177" rx="15" stroke="#425373" stroke-width="1.5"/><path d="M74 95H826" stroke="#506987" stroke-width="7" stroke-linecap="round"/><path d="M74 95H826" stroke="#172638" stroke-dasharray="10 9" stroke-width="4"/><g transform="translate(170 95)">
+
+ <circle r="55" stroke="#7086ac" stroke-width="2" fill="#142643"/>
+ <circle r="44" fill="#30456a" stroke="#647697" stroke-width="4"/>
+ <path d="M-28 -5Q-24 -25 -5 -28" fill="none" stroke="#7488a2" stroke-width="6" stroke-linecap="round"/>
+ <path d="M-12 4H12" stroke="#bdcee3" stroke-width="5" stroke-linecap="round"/>
+ </g><g transform="translate(450 95)">
+ <circle r="85" fill="url(#lamp)"/>
+ <circle r="55" stroke="#7086ac" stroke-width="2" fill="#142643"/>
+ <circle r="44" fill="#ffcf78" stroke="#fff3c9" stroke-width="4"/>
+ <path d="M-28 -5Q-24 -25 -5 -28" fill="none" stroke="#fff4d6" stroke-width="6" stroke-linecap="round"/>
+ <path d="M-12 4H12M0 -8V16" stroke="#634530" stroke-width="5" stroke-linecap="round"/>
+ </g><g transform="translate(730 95)">
+
+ <circle r="55" stroke="#7086ac" stroke-width="2" fill="#142643"/>
+ <circle r="44" fill="#30456a" stroke="#647697" stroke-width="4"/>
+ <path d="M-28 -5Q-24 -25 -5 -28" fill="none" stroke="#7488a2" stroke-width="6" stroke-linecap="round"/>
+ <path d="M-12 4H12" stroke="#bdcee3" stroke-width="5" stroke-linecap="round"/>
+ </g></svg>

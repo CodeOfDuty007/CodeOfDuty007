@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 216" width="900" height="216" fill="none" role="img" aria-labelledby="title desc">
+<title id="title">Three radio frequencies</title>
+<desc id="desc">A has 2, 2, 2 pulses. B has 1, 2, 1 pulses. C has 2, 4, 1 pulses.</desc>
+<style>text{font-family:'Helvetica Neue',Arial,'Liberation Sans',sans-serif}.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><radialGradient id="lamp"><stop stop-color="#fff9bc" stop-opacity=".85"/><stop offset="100%" stop-color="#f9d956" stop-opacity="0"/></radialGradient><linearGradient id="panel" x2="0%" y2="100%"><stop offset="0%" stop-color="#1e2c4a"/><stop offset="100%" stop-color="#101b34"/></linearGradient></defs>
+<rect width="900" height="216" rx="20" fill="url(#panel)"/>
+<rect x="9" y="9" width="882" height="198" rx="15" stroke="#425373" stroke-width="1.5"/><g transform="translate(144 102)">
+ <circle cy="-49" cx="5" r="21" fill="#394566"/>
+ <text y="-40" x="5" font-size="27" fill="#ffe8bc" class="mono" font-weight="bold" text-anchor="middle">A</text>
+ <path d="M-111 31H121" stroke="#4a6d87" stroke-width="3"/>
+ <path d="M-89 2V60" stroke="#7de1ce" stroke-width="9" stroke-linecap="round"/><path d="M-73 2V60" stroke="#7de1ce" stroke-width="9" stroke-linecap="round"/><path d="M-3 2V60" stroke="#7de1ce" stroke-width="9" stroke-linecap="round"/><path d="M13 2V60" stroke="#7de1ce" stroke-width="9" stroke-linecap="round"/><path d="M83 2V60" stroke="#7de1ce" stroke-width="9" stroke-linecap="round"/><path d="M99 2V60" stroke="#7de1ce" stroke-width="9" stroke-linecap="round"/>
+ </g><path d="M299 38V175" stroke="#495875" stroke-width="2" stroke-dasharray="4 6"/><g transform="translate(446 102)">
+ <circle cy="-49" cx="5" r="21" fill="#394566"/>
+ <text y="-40" x="5" font-size="27" fill="#ffe8bc" class="mono" font-weight="bold" text-anchor="middle">B</text>
+ <path d="M-111 31H121" stroke="#4a6d87" stroke-width="3"/>
+ <path d="M-81 2V60" stroke="#7de1ce" stroke-width="9" stroke-linecap="round"/><path d="M-3 2V60" stroke="#7de1ce" stroke-width="9" stroke-linecap="round"/><path d="M13 2V60" stroke="#7de1ce" stroke-width="9" stroke-linecap="round"/><path d="M91 2V60" stroke="#7de1ce" stroke-width="9" stroke-linecap="round"/>
+ </g><path d="M601 38V175" stroke="#495875" stroke-width="2" stroke-dasharray="4 6"/><g transform="translate(748 102)">
+ <circle cy="-49" cx="5" r="21" fill="#394566"/>
+ <text y="-40" x="5" font-size="27" fill="#ffe8bc" class="mono" font-weight="bold" text-anchor="middle">C</text>
+ <path d="M-111 31H121" stroke="#4a6d87" stroke-width="3"/>
+ <path d="M-89 2V60" stroke="#7de1ce" stroke-width="9" stroke-linecap="round"/><path d="M-73 2V60" stroke="#7de1ce" stroke-width="9" stroke-linecap="round"/><path d="M-19 2V60" stroke="#7de1ce" stroke-width="9" stroke-linecap="round"/><path d="M-3 2V60" stroke="#7de1ce" stroke-width="9" stroke-linecap="round"/><path d="M13 2V60" stroke="#7de1ce" stroke-width="9" stroke-linecap="round"/><path d="M29 2V60" stroke="#7de1ce" stroke-width="9" stroke-linecap="round"/><path d="M91 2V60" stroke="#7de1ce" stroke-width="9" stroke-linecap="round"/>
+ </g></svg>
